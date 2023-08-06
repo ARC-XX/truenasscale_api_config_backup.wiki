@@ -1,9 +1,8 @@
 First Login into your TrueNas Scale System via the WebUI.
 
-On the Top right Corner you should see the User Icon (next to the power options).
+On the Top right Corner you should see the User Icon (next to the power options), click on that.
 
-Then a drop down menu should appear, click on API-Key
-
+Then a drop down menu should appear, click on API-Key.
 
 ![grafik](https://github.com/ARC-XX/truenasscale_api_config_backup/assets/76841018/bbe2e698-0f5a-483a-9cc4-8ce7dd1f107b)
 
