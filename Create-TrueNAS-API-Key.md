@@ -15,12 +15,9 @@ Then choose a Name for the API Key for example: Backup
 ![grafik](https://github.com/ARC-XX/truenasscale_api_config_backup/assets/76841018/1e236aa3-d2c6-45b2-a1f8-5e8c4c334657)
 
 Now you get shown the API Key, save it as it will not be visible after you close the window.
+
 That is the API Key, that you need to copy into the Script.
 
 ![grafik](https://github.com/ARC-XX/truenasscale_api_config_backup/assets/76841018/f57bc6de-f411-4674-92af-834fb8383be2)
 
-
-
-
-
-
+Now you created your API Token and can add it to your Bash script.
